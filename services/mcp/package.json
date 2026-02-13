@@ -31,7 +31,7 @@
         "@modelcontextprotocol/ext-apps": "^1.0.1",
         "@modelcontextprotocol/sdk": "^1.25.3",
         "@toon-format/toon": "^2.1.0",
-        "agents": "^0.0.113",
+        "agents": "^0.3.10",
         "ai": "^5.0.18",
         "fflate": "^0.7.4",
         "posthog-js-lite": "4.2.2",
